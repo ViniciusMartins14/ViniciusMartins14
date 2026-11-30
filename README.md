@@ -5,72 +5,58 @@
 
 **Software Engineer @ IBM**
 
-Backend Engineering · Full-Stack Development · Software Architecture
+Backend Engineering · Full-Stack Development
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-lemos-martins-dev/)
-[![GitHub](https://img.shields.io/badge/Historical_GitHub_Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/viniciusll)
+[![Previous GitHub](https://img.shields.io/badge/Previous_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/viniciusll)
 
 </div>
 
-## About me
+## About Me
 
-I've been working in software development since July 2018, building and maintaining enterprise applications with a primary focus on backend engineering.
+Software Engineer with professional experience since July 2018, specializing in backend development with Node.js, TypeScript and NestJS, while also working across the full stack.
 
-My experience spans the development of business-critical systems, payment integrations, automation, and full-stack applications.
+At IBM, I work on the development, maintenance and evolution of enterprise applications, including payment systems, banking integrations and self-service solutions.
 
-I'm interested in understanding business problems, evaluating architectural trade-offs, and building software that remains maintainable as requirements evolve.
+## Selected Engineering Contributions
 
-## Professional Highlights
+- Collaborated on the automation and standardization of software deployment across **43 self-service kiosks**.
+- Developed a **GraphQL proof of concept**, presented to approximately 60 professionals and later adopted by another team.
+- Contributed to the maintenance and evolution of business-critical payment systems and banking file integrations.
 
-- Development and maintenance of payment processing systems and banking file integrations.
-- Collaboration on the automation and standardization of software deployment across 43 self-service kiosks.
-- Development of a GraphQL proof of concept presented to approximately 60 professionals and subsequently adopted by another team.
-- Evolution and maintenance of enterprise applications, including legacy systems.
-- Automated testing, code review, and technical investigations.
+## Technical Skills
 
-## Technology Stack
+| Area | Technologies & Practices |
+| :--- | :--- |
+| Backend | Node.js, TypeScript, JavaScript, NestJS |
+| Frontend | React, TypeScript, JavaScript, HTML, CSS |
+| Ruby Ecosystem | Ruby, Ruby on Rails |
+| API Development | REST, GraphQL |
+| Software Quality | Unit Testing, E2E Testing, WebdriverIO, Code Review |
+| Version Control | Git, GitHub |
 
-### Languages
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=js,ts,ruby,html,css)
+![Technology Stack](https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,react,html,css,ruby,rails,graphql,git,github&perline=12)
 
-### Backend
+</div>
 
-![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,rails)
+## Engineering Approach
 
-### Frontend
+I believe architecture should evolve with business requirements, rather than introduce complexity in anticipation of problems that may never exist.
 
-![Frontend](https://skillicons.dev/icons?i=react)
+My approach is based on:
 
-### API Development
-
-- REST
-- GraphQL
-
-### Software Quality & Tooling
-
-![Tools](https://skillicons.dev/icons?i=git,github)
-
-- Unit and end-to-end testing
-- Code review
-- WebdriverIO
-
-## Engineering Philosophy
-
-Architecture is a response to business needs, not a starting assumption.
-
-I favor modular, maintainable systems with clear boundaries and well-defined contracts. Architectural complexity should be introduced when there is a concrete problem to solve.
-
-My approach to software engineering is guided by:
-
-- Business requirements and operational constraints.
-- Explicit architectural trade-offs.
+- Clear architectural boundaries and explicit contracts.
+- Simplicity without compromising maintainability.
 - Scalability driven by measurable demand.
-- Maintainability and separation of responsibilities.
-- Automated testing and system reliability.
+- Technical decisions that consider both engineering and operational costs.
+- Reliability through automated testing and continuous improvement.
 
 ## Technical Writing
 
-I write about software architecture, modular monoliths, microservices, scalability, and the trade-offs behind engineering decisions.
+I write about software architecture, microservices, modular monoliths and engineering trade-offs.
+
+My perspective is that architectural decisions should be evaluated in the context of business requirements, team capacity, operational costs and actual scalability needs.
 
 Read my articles on [LinkedIn](https://www.linkedin.com/in/vinicius-lemos-martins-dev/).
